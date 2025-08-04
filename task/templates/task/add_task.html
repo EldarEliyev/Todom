@@ -1,0 +1,7 @@
+<!-- add_task.html -->
+<h2>Yeni Task əlavə et</h2>
+<form method="post">
+    {% csrf_token %}
+    <input type="text" name="title" placeholder="Başlıq yazın">
+    <button type="submit">Əlavə et</button>
+</form>
